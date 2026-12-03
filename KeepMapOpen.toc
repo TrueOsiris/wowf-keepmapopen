@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: KeepMapOpen
+## Notes: Keep the world map open until you press the map key or Escape, or click its close button.
+## Author: TrueOsiris
+## Version: 1.0.5
+## SavedVariables: KeepMapOpenDB
+## OptionalDeps: BetterMaps, ForeverMapMover, Leatrix_Maps, Leatrix_Plus, BlizzMove, Questie
+## IconTexture: Interface\Icons\INV_Misc_Map_01
+
+KeepMapOpen.lua
